@@ -5,13 +5,11 @@ class Solution:
         freq = len(n)
         same = []
         for i in n:
-            print(5,n.count(i), i)
             if n.count(i) <= freq:
                 if n.count(i)==freq:
                     same.append(i)
                 else:
                     same = []
-                print(n.count(i), i)
                 value = i
                 freq = n.count(i)
                 same.append(i)
